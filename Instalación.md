@@ -31,8 +31,8 @@ Si estás usando Docker Desktop, **debés tenerlo abierto**:
 
    ![Release 1](https://github.com/user-attachments/assets/35a6fe0e-7d2b-499b-8a4a-9251d1bee4fc)  
    ![Release 2](https://github.com/user-attachments/assets/a54310c6-6331-46e6-a047-9393ff3a4627)
-
-2. En Windows, es posible que el sistema muestre una advertencia de seguridad por tratarse de un archivo `.exe`. Aceptá los permisos para continuar con la instalación.
+2. Para ejecutar en linux usar el siguiente comando ``` sudo dpkg -i ./miyuki.deb```
+3. En Windows, es posible que el sistema muestre una advertencia de seguridad por tratarse de un archivo `.exe`. Aceptá los permisos para continuar con la instalación.
 
    ![Permitir ejecución](https://github.com/user-attachments/assets/c6bb92b4-1dbb-47e6-8164-c830a95110f7)
 
