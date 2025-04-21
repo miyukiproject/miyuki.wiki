@@ -59,8 +59,12 @@ Finalmente, ejecutá la aplicación para comenzar a practicar los ejercicios de 
 
 ### 🎥 Video tutorial
 
-Si preferís seguir la instalación paso a paso con un video, podés ver este tutorial:  
-📺 [Ver video](https://www.youtube.com/watch?si=BI1ntWTQXffnSU1e&v=CbUZsOjp4BQ&feature=youtu.be)
+Si preferís seguir la instalación paso a paso con un video, podés ver este tutorial:
+  
+[Para Windows](https://www.youtube.com/watch?si=BI1ntWTQXffnSU1e&v=CbUZsOjp4BQ&feature=youtu.be)
+
+[Para Linux](https://www.youtube.com/watch?v=PAgZ9f_FK1U)
+
 
 ---
 
