@@ -53,7 +53,7 @@ Miyuki quedará instalado como una aplicación en tu sistema:
 
 Finalmente, ejecutá la aplicación para comenzar a practicar los ejercicios de los distintos paradigmas:
 
-![Miyuki](https://github.com/user-attachments/assets/4444793c-2da8-416c-91a4-b89298f5fd95)
+![Miyuki](https://github.com/user-attachments/assets/1b7cc471-6968-470a-9b6d-af1547d51627)
 
 ---
 
