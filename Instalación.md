@@ -24,7 +24,7 @@ Si estás usando Docker Desktop, **debés tenerlo abierto**:
 
 ### ⬇️ Descargar Miyuki (Mumuki Stateless)
 
-1. Ingresá al [último release de Miyuki](https://github.com/mumuki/mumuki-stateless/releases) y descargá el archivo correspondiente a tu sistema operativo:
+1. Ingresá al [último release de Miyuki](https://github.com/flbulgarelli/miyuki/releases) y descargá el archivo correspondiente a tu sistema operativo:
 
    - **Windows:** `Miyuki-{version}.Setup.exe`  
    - **Linux:** `miyuki_{version}_amd64.deb`
