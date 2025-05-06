@@ -26,7 +26,7 @@ Si estás usando Docker Desktop, **debés tenerlo abierto**:
 
 1. Ingresá al [último release de Miyuki](https://github.com/flbulgarelli/miyuki/releases) y descargá el archivo correspondiente a tu sistema operativo:
 
-   - **Windows:** `Miyuki-{version}.Setup.exe`  
+   - **Windows:** `MiyukiInstaller.exe`  
    - **Linux:** `miyuki_{version}_amd64.deb`
 
    ![Release 1](https://github.com/user-attachments/assets/35a6fe0e-7d2b-499b-8a4a-9251d1bee4fc)  
