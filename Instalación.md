@@ -72,4 +72,4 @@ Si preferís seguir la instalación paso a paso con un video, podés ver este tu
 ### 💬 Canal de dudas
 
 Si tenés dudas o problemas durante la instalación, podés consultar en el canal de Discord:  
-🔗 [Canal de dudas en Discord](https://discord.com/channels/1362499293314810068/1362513296057565446)
+🔗 [Canal de dudas en Discord](https://discord.com/invite/Ak4ee7fcSM)
