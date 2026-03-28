@@ -2,12 +2,9 @@
 
 ### 📋 Requisitos previos
 
-Actualmente, **solo se soportan sistemas operativos Windows y Linux**.  
-**MacOS aún no está disponible.**
+Antes de comenzar, aseguráte de tener instalado Docker:
 
-Antes de comenzar, asegurate de tener instalado Docker:
-
-- **Windows / Linux:** Podés descargar e instalar [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
+- **Windows / Linux / macOS:** Podés descargar e instalar [Docker Desktop](https://docs.docker.com/get-started/get-docker/).
 - **Linux:** Alternativamente, podés instalar únicamente el [motor de Docker](https://docs.docker.com/engine/install/).
 
 ---
@@ -22,24 +19,32 @@ Si estás usando Docker Desktop, **debés tenerlo abierto**:
 
 ---
 
-### ⬇️ Descargar Miyuki (Mumuki Stateless)
+### Windows / [Video](https://www.youtube.com/watch?si=BI1ntWTQXffnSU1e&v=CbUZsOjp4BQ&feature=youtu.be)
 
-1. Ingresá al [último release de Miyuki](https://github.com/flbulgarelli/miyuki/releases) y descargá el archivo correspondiente a tu sistema operativo:
+  1. Ingresá al [último release de Miyuki](https://github.com/flbulgarelli/miyuki/releases) y descargá el archivo `MiyukiInstaller.exe`.
+  2. Con Docker Desktop abierto, hacé doble click en el archivo descargado. Este instalará Miyuki, una vez que termine se abrirá la aplicación.
 
-   - **Windows:** `MiyukiInstaller.exe`  
-   - **Linux:** `miyuki_{version}_amd64.deb`
+  > [!IMPORTANT]
+  En Windows, es posible que el sistema muestre una advertencia de seguridad por tratarse de un archivo `.exe`. Aceptá los permisos para continuar con la instalación.
+  ![Permitir ejecución](https://github.com/user-attachments/assets/c6bb92b4-1dbb-47e6-8164-c830a95110f7)
 
-   ![Release 1](https://github.com/user-attachments/assets/aa0bcb64-d4b5-4494-ac2b-584e68344f96)
-   ![Release 2](https://github.com/user-attachments/assets/6175491c-c149-4463-ba89-97459da998b9)
+### Linux / [Video](https://www.youtube.com/watch?v=PAgZ9f_FK1U)
+  1. Ingresá al [último release de Miyuki](https://github.com/flbulgarelli/miyuki/releases) y descargá el archivo `miyuki_{version}_amd64.deb`.
+  2. Con Docker Desktop abierto (o Docker Engine corriendo), ejecutá el siguiente comando `sudo dpkg -i ./miyuki.deb` en donde hayas descargado el archivo `.deb`.
+  3. Una vez el comando haya terminado, podés ejecutar el comando `miyuki` para abrir la aplicación o usar el menú de aplicaciones que tu distribución provea.
 
-2. Para ejecutar en linux usar el siguiente comando ``` sudo dpkg -i ./miyuki.deb```
-3. En Windows, es posible que el sistema muestre una advertencia de seguridad por tratarse de un archivo `.exe`. Aceptá los permisos para continuar con la instalación.
+### macOS
+  Dependiendo de la arquitectura de tu procesador descargá la version que corresponda. En "Acerca de esta Mac" podés consultar tu procesador:
 
-   ![Permitir ejecución](https://github.com/user-attachments/assets/c6bb92b4-1dbb-47e6-8164-c830a95110f7)
+  * Si es Intel -> [Descarga x64](https://drive.google.com/file/d/14XgpkVs2uGECCOKo6yF4G9jm-1R-wZSW/view?usp=sharing)
+  * Si es Apple M1/M2/M3 o alguna de sus variantes -> [Descarga ARM](https://drive.google.com/file/d/1bGKkgXqsjPFgOmBizmegDywsqiXam4bl/view?usp=sharing)
+
+  1. Una vez descargado el archivo `.zip`, extraélo.
+  2. Te quedará un archivo `Miyuki.app`, desde la terminal en esa misma carpeta, ejecutá `open Miyuki.app`
 
 ---
 
-### ⚙️ Ejecutar el instalador de Miyuki
+### 🏗️ Contenedores
 
 Al ejecutar el instalador, se descargarán varias imágenes de Docker y se configurarán automáticamente los contenedores necesarios.  
 Este proceso puede tardar unos minutos ⏳ la primera vez que se realiza.
@@ -47,25 +52,6 @@ Este proceso puede tardar unos minutos ⏳ la primera vez que se realiza.
 Una vez finalizado correctamente, deberías poder visualizar todos los contenedores activos:
 
 ![Contenedores](https://github.com/user-attachments/assets/596f50c0-9add-4d53-97a0-896814aa85bf)
-
-Miyuki quedará instalado como una aplicación en tu sistema:
-
-![Aplicación](https://github.com/user-attachments/assets/8720070f-3a0f-4b07-a52c-3171090909a9)
-
-Finalmente, ejecutá la aplicación para comenzar a practicar los ejercicios de los distintos paradigmas:
-
-![Miyuki](https://github.com/user-attachments/assets/1b7cc471-6968-470a-9b6d-af1547d51627)
-
----
-
-### 🎥 Video tutorial
-
-Si preferís seguir la instalación paso a paso con un video, podés ver este tutorial:
-  
-[Para Windows](https://www.youtube.com/watch?si=BI1ntWTQXffnSU1e&v=CbUZsOjp4BQ&feature=youtu.be)
-
-[Para Linux](https://www.youtube.com/watch?v=PAgZ9f_FK1U)
-
 
 ---
 
