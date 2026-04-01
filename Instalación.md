@@ -40,7 +40,8 @@ Si estás usando Docker Desktop, **debés tenerlo abierto**:
   * Si es Apple M1/M2/M3 o alguna de sus variantes -> [Descarga ARM](https://drive.google.com/file/d/1bGKkgXqsjPFgOmBizmegDywsqiXam4bl/view?usp=sharing)
 
   1. Una vez descargado el archivo `.zip`, extraélo.
-  2. Te quedará un archivo `Miyuki.app`, desde la terminal en esa misma carpeta, ejecutá `open Miyuki.app`
+  2. En el mismo directorio donde extrajiste el `.zip`, ejecutá el comando `xattr -d com.apple.quarantine Miyuki.app`
+  3. Finalmente para abrir la app ejecutá `open Miyuki.app`
 
 ---
 
